@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="MarketTable" format=3 uid="uid://dtfko6wsysrn6"]
+
+[ext_resource type="Script" uid="uid://cjydphlk4a2r7" path="res://diccionarios/items/ItemData.cs" id="1_ikc7w"]
+[ext_resource type="Script" uid="uid://ce35k0uucvn8b" path="res://diccionarios/market/MarketTable.cs" id="1_oeya5"]
+[ext_resource type="Resource" uid="uid://bimljo2tbxkeb" path="res://diccionarios/items/ammo/light_ammo.tres" id="2_mhq2u"]
+[ext_resource type="Resource" uid="uid://vl0lw6oif04r" path="res://diccionarios/items/medic/bandage.tres" id="3_ij4md"]
+[ext_resource type="Resource" uid="uid://bqjl78ue3jnya" path="res://diccionarios/items/medic/sterilebandage.tres" id="4_adm11"]
+[ext_resource type="Resource" uid="uid://c246x6i2cobe8" path="res://diccionarios/items/ammo/Shells.tres" id="5_ij4md"]
+[ext_resource type="Resource" uid="uid://d4ecikyi2b1s4" path="res://diccionarios/items/ammo/heavy_ammo.tres" id="6_adm11"]
+
+[resource]
+script = ExtResource("1_oeya5")
+NPCName = "Comerciante"
+Greeting = "¿Traes algo de valor?"
+ItemPool = Array[ExtResource("1_ikc7w")]([ExtResource("2_mhq2u"), ExtResource("3_ij4md"), ExtResource("4_adm11"), ExtResource("5_ij4md"), ExtResource("6_adm11")])
+StockMax = 6
+metadata/_custom_type_script = "uid://ce35k0uucvn8b"

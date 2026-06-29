@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AmmoResource" format=3 uid="uid://d4ecikyi2b1s4"]
+
+[ext_resource type="Texture2D" uid="uid://vagnpubkhgi" path="res://sprites/items/ammo/ammoheavy.png" id="1_1t357"]
+[ext_resource type="Script" uid="uid://bwb4t2ixfwre" path="res://diccionarios/items/ammo/AmmoResource.cs" id="1_mk7w6"]
+
+[resource]
+script = ExtResource("1_mk7w6")
+Tipo = 1
+ItemName = "Heavy Ammo"
+ItemID = "HEAVY_AMMO"
+Icon = ExtResource("1_1t357")
+Value = 50
+StackMax = 1
+metadata/_custom_type_script = "uid://bwb4t2ixfwre"

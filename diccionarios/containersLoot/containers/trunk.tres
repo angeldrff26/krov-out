@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="ContainerResource" format=3 uid="uid://bnkj3dpfl3j46"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_e1758"]
+[ext_resource type="Resource" uid="uid://3d1k4jppml5g" path="res://diccionarios/containersLoot/loot/ammo/ammolightLoot.tres" id="2_3v7c0"]
+[ext_resource type="Script" uid="uid://ctbms4de8hu8r" path="res://diccionarios/scriptsresource/ContainerResource.cs" id="2_qb6d0"]
+[ext_resource type="Resource" uid="uid://c0appcqnux8k5" path="res://diccionarios/containersLoot/loot/medic/sterilebandageLoot.tres" id="3_0sux0"]
+[ext_resource type="Resource" uid="uid://q3dl6ndk81wc" path="res://diccionarios/containersLoot/loot/weapons/kilo-9Loot.tres" id="4_kndai"]
+[ext_resource type="Resource" uid="uid://dgkqx1khqwbrv" path="res://diccionarios/containersLoot/loot/GenericItems/CigarretteBoxLoot.tres" id="5_kndai"]
+[ext_resource type="Resource" uid="uid://bvn7fnew280bh" path="res://diccionarios/containersLoot/loot/GenericItems/GoldRingLoot.tres" id="6_gu8rt"]
+[ext_resource type="Resource" uid="uid://dx24lckuxty26" path="res://diccionarios/containersLoot/loot/weapons/ShotgunLoot.tres" id="7_gu8rt"]
+[ext_resource type="Resource" uid="uid://cjqddbqxry43k" path="res://diccionarios/containersLoot/loot/ammo/ammoheavy.tres" id="8_t3r3d"]
+[ext_resource type="Resource" uid="uid://dsjxcllslfgde" path="res://diccionarios/containersLoot/loot/ammo/ammoshells.tres" id="9_63j6w"]
+[ext_resource type="Resource" uid="uid://cmuwjghu7av4r" path="res://diccionarios/containersLoot/loot/GenericItems/EngranajesLoot.tres" id="10_63j6w"]
+[ext_resource type="Resource" uid="uid://cudlvtc40fpbf" path="res://diccionarios/containersLoot/loot/GenericItems/TJGreenLoot.tres" id="11_o0n10"]
+
+[resource]
+script = ExtResource("2_qb6d0")
+ContainerName = "Trunk "
+LootTable = Array[ExtResource("1_e1758")]([ExtResource("2_3v7c0"), ExtResource("3_0sux0"), ExtResource("4_kndai"), ExtResource("5_kndai"), ExtResource("6_gu8rt"), ExtResource("7_gu8rt"), ExtResource("8_t3r3d"), ExtResource("9_63j6w"), ExtResource("10_63j6w"), ExtResource("11_o0n10")])
+metadata/_custom_type_script = "uid://ctbms4de8hu8r"

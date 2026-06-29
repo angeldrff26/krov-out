@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="WeaponResource" format=3 uid="uid://bagrh6ukpg1ws"]
+
+[ext_resource type="Texture2D" uid="uid://g2qkg35vpjrk" path="res://sprites/items/weapons/shotgun1.png" id="1_1em64"]
+[ext_resource type="Script" uid="uid://ch5a4v07ybcan" path="res://diccionarios/items/weapons/WeaponResource.cs" id="1_qgccn"]
+[ext_resource type="AudioStream" uid="uid://bu5p5xow0w1l3" path="res://sound/disparos/shellsShot.ogg" id="2_uffv5"]
+
+[resource]
+script = ExtResource("1_qgccn")
+SonidoDisparo = ExtResource("2_uffv5")
+AnimID = "shotgun"
+Damage = 16
+CritDamage = 20
+Distance = 85.0
+Recoil = 0.15
+FireRate = 1.5
+RequiredAmmo = 2
+AmmoCapacity = 12
+TimeReload = 5.0
+PelletsPerShot = 6
+BleedChance = 0.6
+StunChance = 0.2
+ArmorPenetration = 0.5
+ItemName = "Shotgun"
+ItemID = "SHOTGUN"
+Icon = ExtResource("1_1em64")
+Value = 450
+StackMax = 1
+metadata/_custom_type_script = "uid://ch5a4v07ybcan"

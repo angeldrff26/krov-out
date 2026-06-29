@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://13mviveyk8s6"]
+
+[ext_resource type="Script" uid="uid://iaaar4fspoya" path="res://scripts/LootContainer.cs" id="1_1syo6"]
+[ext_resource type="AudioStream" uid="uid://d05dcmdr41m0a" path="res://sound/Abrir/freesound_community-abrir-plastico-102523.mp3" id="2_gnoiu"]
+[ext_resource type="AudioStream" uid="uid://ccxamx2va42b6" path="res://sound/Abrir/freesound_community-abrir-puerta-102524.mp3" id="3_y1n5k"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_e65fl"]
+radius = 16.0
+
+[node name="Container" type="Area2D" unique_id=516202479]
+collision_layer = 128
+collision_mask = 2
+script = ExtResource("1_1syo6")
+SonidosApertura = Array[AudioStream]([ExtResource("2_gnoiu"), ExtResource("3_y1n5k")])
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=952278039]
+shape = SubResource("CircleShape2D_e65fl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=286985799]

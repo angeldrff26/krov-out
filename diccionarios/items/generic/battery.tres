@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://xht1oug4fy45"]
+
+[ext_resource type="Script" uid="uid://cjydphlk4a2r7" path="res://diccionarios/items/ItemData.cs" id="1_mymkp"]
+[ext_resource type="Texture2D" uid="uid://dw22wstunp4u6" path="res://sprites/items/genericItems/batery.png" id="1_y51n7"]
+
+[resource]
+script = ExtResource("1_mymkp")
+ItemName = "Battery"
+ItemID = "BATTERY_ITEM"
+Icon = ExtResource("1_y51n7")
+Value = 35
+StackMax = 0
+metadata/_custom_type_script = "uid://cjydphlk4a2r7"

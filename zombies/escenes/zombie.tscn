@@ -1,0 +1,167 @@
+[gd_scene format=3 uid="uid://bncr82snekc0g"]
+
+[ext_resource type="Texture2D" uid="uid://din40x3y2pldk" path="res://sprites/zombies/zombiebaseWALK.png" id="1_8vs14"]
+[ext_resource type="Script" uid="uid://cdtf32oa8bfqx" path="res://zombies/scripts/Zombie.cs" id="1_xl3aw"]
+[ext_resource type="Texture2D" uid="uid://bre10ywcqndpt" path="res://sprites/zombies/zombieBruiserWALK.png" id="2_1w15h"]
+[ext_resource type="AudioStream" uid="uid://ct3jxvanvs2uk" path="res://sound/zombies/zombie1.mp3" id="2_fyx7f"]
+[ext_resource type="AudioStream" uid="uid://ci75inx0bcyxq" path="res://sound/zombies/zombie2.mp3" id="3_cf6w6"]
+[ext_resource type="Texture2D" uid="uid://d354h683ufbi" path="res://sprites/zombies/zombieerranteWALK.png" id="3_xplum"]
+[ext_resource type="AudioStream" uid="uid://b13dsikx2aom1" path="res://sound/zombies/zombie3.mp3" id="4_1he7j"]
+[ext_resource type="Script" uid="uid://b77w2b2pixp4y" path="res://zombies/scripts/ZombieRadar.cs" id="5_jq20m"]
+[ext_resource type="AudioStream" uid="uid://u11fcq4rm7b5" path="res://sound/zombies/headshot.mp3" id="5_xaray"]
+
+[sub_resource type="Gradient" id="Gradient_xl3aw"]
+offsets = PackedFloat32Array(0.8401517)
+colors = PackedColorArray(0.54513496, 1.3175793e-06, 3.85046e-07, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_1w15h"]
+gradient = SubResource("Gradient_xl3aw")
+width = 2
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2vx1m"]
+atlas = ExtResource("2_1w15h")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dym8k"]
+atlas = ExtResource("2_1w15h")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wpyug"]
+atlas = ExtResource("2_1w15h")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fyx7f"]
+atlas = ExtResource("2_1w15h")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cf6w6"]
+atlas = ExtResource("3_xplum")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1he7j"]
+atlas = ExtResource("3_xplum")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xaray"]
+atlas = ExtResource("3_xplum")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vn3fo"]
+atlas = ExtResource("3_xplum")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xl3aw"]
+atlas = ExtResource("1_8vs14")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1w15h"]
+atlas = ExtResource("1_8vs14")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xplum"]
+atlas = ExtResource("1_8vs14")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jq20m"]
+atlas = ExtResource("1_8vs14")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2vx1m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2vx1m")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dym8k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wpyug")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fyx7f")
+}],
+"loop": true,
+"name": &"bruiser",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cf6w6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1he7j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xaray")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vn3fo")
+}],
+"loop": true,
+"name": &"errante",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xl3aw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1w15h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xplum")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jq20m")
+}],
+"loop": true,
+"name": &"zombie",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dym8k"]
+radius = 8.062258
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wpyug"]
+
+[node name="zombie" type="CharacterBody2D" unique_id=2002809652]
+collision_layer = 8
+collision_mask = 127
+script = ExtResource("1_xl3aw")
+"GruñidosAleatorios" = Array[AudioStream]([ExtResource("2_fyx7f"), ExtResource("3_cf6w6"), ExtResource("4_1he7j")])
+SonidoHeadshot = ExtResource("5_xaray")
+
+[node name="BloodParticles" type="CPUParticles2D" parent="." unique_id=47767230]
+emitting = false
+amount = 45
+texture = SubResource("GradientTexture1D_1w15h")
+lifetime = 0.45
+one_shot = true
+explosiveness = 0.5
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 45.0
+initial_velocity_max = 65.0
+damping_min = 50.0
+damping_max = 50.0
+scale_amount_min = 0.5
+scale_amount_max = 1.25
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1417175806]
+sprite_frames = SubResource("SpriteFrames_2vx1m")
+animation = &"errante"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1219860563]
+shape = SubResource("CircleShape2D_dym8k")
+
+[node name="VisionRay" type="RayCast2D" parent="." unique_id=558809878]
+target_position = Vector2(16, 0)
+
+[node name="Area2D" type="Area2D" parent="." unique_id=337115162]
+
+[node name="DetectArea" type="CollisionShape2D" parent="Area2D" unique_id=1005273670]
+shape = SubResource("CircleShape2D_wpyug")
+
+[node name="ZombieRadar" type="Node2D" parent="." unique_id=597070064]
+script = ExtResource("5_jq20m")

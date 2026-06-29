@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ContainerLootEntry" format=3 uid="uid://c4nm7yin26in1"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_i4vl3"]
+[ext_resource type="Resource" uid="uid://vl0lw6oif04r" path="res://diccionarios/items/medic/bandage.tres" id="1_lmsqy"]
+
+[resource]
+script = ExtResource("1_i4vl3")
+Item = ExtResource("1_lmsqy")
+Chance = 0.15
+MaxQty = 2
+metadata/_custom_type_script = "uid://dp3tb1vskqro8"

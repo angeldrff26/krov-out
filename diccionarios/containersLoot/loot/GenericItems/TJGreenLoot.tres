@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ContainerLootEntry" format=3 uid="uid://cudlvtc40fpbf"]
+
+[ext_resource type="Resource" uid="uid://b7vbmomhy3irx" path="res://diccionarios/items/generic/tarjetgreen.tres" id="1_1ujfd"]
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_mhxd5"]
+
+[resource]
+script = ExtResource("1_mhxd5")
+Item = ExtResource("1_1ujfd")
+Chance = 0.025
+metadata/_custom_type_script = "uid://dp3tb1vskqro8"

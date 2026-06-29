@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="AmmoResource" format=3 uid="uid://bimljo2tbxkeb"]
+
+[ext_resource type="Script" uid="uid://bwb4t2ixfwre" path="res://diccionarios/items/ammo/AmmoResource.cs" id="1_xk8t7"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_bu4jw"]
+load_path = "res://.godot/imported/ammolight.png-8cdbb616ffb429955ce2ce2a70f2f02c.ctex"
+
+[resource]
+script = ExtResource("1_xk8t7")
+Tipo = 0
+ItemName = "Light Ammo"
+ItemID = "LIGHT_AMMO_KEY"
+Icon = SubResource("CompressedTexture2D_bu4jw")
+Value = 20
+StackMax = 1
+metadata/_custom_type_script = "uid://bwb4t2ixfwre"

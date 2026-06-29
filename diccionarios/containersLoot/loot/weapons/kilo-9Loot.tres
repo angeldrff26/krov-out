@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ContainerLootEntry" format=3 uid="uid://q3dl6ndk81wc"]
+
+[ext_resource type="Resource" uid="uid://bf8fvw7ueriq0" path="res://diccionarios/items/weapons/kilo-9.tres" id="1_umj55"]
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="2_l7si2"]
+
+[resource]
+script = ExtResource("2_l7si2")
+Item = ExtResource("1_umj55")
+Chance = 0.35
+metadata/_custom_type_script = "uid://dp3tb1vskqro8"

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ContainerLootEntry" format=3 uid="uid://dx24lckuxty26"]
+
+[ext_resource type="Resource" uid="uid://bagrh6ukpg1ws" path="res://diccionarios/items/weapons/shotgun.tres" id="1_eji54"]
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_tq0xl"]
+
+[resource]
+script = ExtResource("1_tq0xl")
+Item = ExtResource("1_eji54")
+Chance = 0.05
+metadata/_custom_type_script = "uid://dp3tb1vskqro8"

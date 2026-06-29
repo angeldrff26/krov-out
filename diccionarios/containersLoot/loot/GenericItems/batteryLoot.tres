@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ContainerLootEntry" format=3 uid="uid://4px7aopujlip"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_fby6n"]
+[ext_resource type="Resource" uid="uid://xht1oug4fy45" path="res://diccionarios/items/generic/battery.tres" id="1_rhlr2"]
+
+[resource]
+script = ExtResource("1_fby6n")
+Item = ExtResource("1_rhlr2")
+Chance = 0.19
+MaxQty = 2
+metadata/_custom_type_script = "uid://dp3tb1vskqro8"

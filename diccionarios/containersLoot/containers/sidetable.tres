@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ContainerResource" format=3 uid="uid://b1bmgtofr2wqk"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_n20jm"]
+[ext_resource type="Resource" uid="uid://q3dl6ndk81wc" path="res://diccionarios/containersLoot/loot/weapons/kilo-9Loot.tres" id="2_3kdni"]
+[ext_resource type="Resource" uid="uid://3d1k4jppml5g" path="res://diccionarios/containersLoot/loot/ammo/ammolightLoot.tres" id="3_dmmml"]
+[ext_resource type="Texture2D" uid="uid://dsaby3hq0lrcy" path="res://sprites/containers/sidetable.png" id="4_na3ig"]
+[ext_resource type="Script" uid="uid://ctbms4de8hu8r" path="res://diccionarios/scriptsresource/ContainerResource.cs" id="5_5gcfe"]
+
+[resource]
+script = ExtResource("5_5gcfe")
+ContainerName = "Sidetable"
+Sprite = ExtResource("4_na3ig")
+LootTable = Array[ExtResource("1_n20jm")]([ExtResource("2_3kdni"), ExtResource("3_dmmml")])
+metadata/_custom_type_script = "uid://ctbms4de8hu8r"

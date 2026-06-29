@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="MercenaryStats" format=3 uid="uid://3pfrn7fj8b17"]
+
+[ext_resource type="Script" uid="uid://c0j0j3s44rrge" path="res://diccionarios/scriptsresource/MercenaryStats.cs" id="1_vg0ii"]
+
+[resource]
+script = ExtResource("1_vg0ii")
+Regateo = 0.75
+metadata/_custom_type_script = "uid://c0j0j3s44rrge"

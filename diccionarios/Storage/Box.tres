@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorageResource" format=3 uid="uid://jo83xlprsxio"]
+
+[ext_resource type="Texture2D" uid="uid://644loea43ur6" path="res://sprites/storage/WoodenBox.png" id="1_5rf7h"]
+[ext_resource type="Script" uid="uid://c8vks3pvgwkk2" path="res://diccionarios/Storage/StorageResource.cs" id="2_5npg2"]
+
+[resource]
+script = ExtResource("2_5npg2")
+StorageID = "storage_woodenbox"
+DisplayName = "Wooden Box"
+Icon = ExtResource("1_5rf7h")

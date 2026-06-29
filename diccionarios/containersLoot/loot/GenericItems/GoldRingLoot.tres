@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ContainerLootEntry" format=3 uid="uid://bvn7fnew280bh"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_cjyo0"]
+[ext_resource type="Resource" uid="uid://b6ahyjs128e86" path="res://diccionarios/items/generic/GoldRing.tres" id="1_k5oxr"]
+
+[resource]
+script = ExtResource("1_cjyo0")
+Item = ExtResource("1_k5oxr")
+Chance = 0.05
+metadata/_custom_type_script = "uid://dp3tb1vskqro8"

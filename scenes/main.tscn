@@ -1,0 +1,245 @@
+[gd_scene format=3 uid="uid://djkflf8s81wqx"]
+
+[ext_resource type="Script" uid="uid://stvw0w2qcll7" path="res://scripts/Main.cs" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://dupam6n3sn1h0" path="res://player/player.tscn" id="1_o5qli"]
+[ext_resource type="Script" uid="uid://d2xanvn8xycyq" path="res://scenes/HUD.cs" id="3_sugp2"]
+[ext_resource type="Script" uid="uid://joqg27skmak3" path="res://scenes/InventoryUI.cs" id="4_jyhfs"]
+[ext_resource type="Texture2D" uid="uid://b3wxp1s4tnjlp" path="res://sprites/overlays&UI/iconseffect/bleedicon.png" id="4_tefeu"]
+[ext_resource type="Texture2D" uid="uid://hysko6y4u0e5" path="res://sprites/overlays&UI/iconseffect/infecticon.png" id="5_o6xl0"]
+[ext_resource type="FontFile" uid="uid://b4y6fbk0jjj2j" path="res://fonts/m5x7.ttf" id="5_trceg"]
+[ext_resource type="Texture2D" uid="uid://bc6ak3kx0i2gy" path="res://sprites/overlays&UI/iconseffect/burn.png" id="6_choun"]
+[ext_resource type="Texture2D" uid="uid://bqpf8mk5sig8j" path="res://sprites/overlays&UI/iconseffect/Radiation.png" id="8_ya4ey"]
+[ext_resource type="Texture2D" uid="uid://bnaiveqeyua1f" path="res://sprites/overlays&UI/iconseffect/Exposure.png" id="9_eb6dy"]
+[ext_resource type="Script" uid="uid://ciev1l2tmuu4c" path="res://scripts/StorageUI.cs" id="11_eb6dy"]
+[ext_resource type="Shader" uid="uid://ccg3lmycpom7o" path="res://shaders/visualaspect.gdshader" id="12_eb6dy"]
+[ext_resource type="Script" uid="uid://d328833vv7gks" path="res://scripts/MarketUI.cs" id="14_a8y0u"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_choun"]
+load_path = "res://.godot/imported/Effect_1.png-ac949477f4a2ef7162594661b54ce8a2.ctex"
+
+[sub_resource type="Gradient" id="Gradient_tefeu"]
+offsets = PackedFloat32Array(0, 0.99939036)
+colors = PackedColorArray(0, 0, 0, 1, 0.25038567, 0.25038567, 0.2503857, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_o6xl0"]
+gradient = SubResource("Gradient_tefeu")
+width = 16
+height = 200
+fill_from = Vector2(0.5, 1)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+metadata/_snap_count = 2
+
+[sub_resource type="Gradient" id="Gradient_o6xl0"]
+offsets = PackedFloat32Array(0.005487954, 1)
+colors = PackedColorArray(0.3386064, 0, 0.016832057, 1, 0.9611749, 0, 0.09186003, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_tipki"]
+gradient = SubResource("Gradient_o6xl0")
+width = 16
+height = 200
+fill_from = Vector2(0.5, 1)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_count = 2
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_eb6dy"]
+shader = ExtResource("12_eb6dy")
+
+[node name="Main" type="Node" unique_id=1710129327]
+script = ExtResource("1_0wfyh")
+
+[node name="CurrentMap" type="Node2D" parent="." unique_id=2079648854]
+
+[node name="Player" parent="." unique_id=7750623 instance=ExtResource("1_o5qli")]
+collision_layer = 2
+
+[node name="InventoryUI" type="CanvasLayer" parent="." unique_id=1716148490]
+layer = 2
+script = ExtResource("4_jyhfs")
+
+[node name="StorageUI" type="CanvasLayer" parent="." unique_id=395409414]
+layer = 2
+visible = false
+script = ExtResource("11_eb6dy")
+
+[node name="MarketUI" type="CanvasLayer" parent="." unique_id=1279245445]
+layer = 10
+script = ExtResource("14_a8y0u")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1455198667]
+script = ExtResource("3_sugp2")
+
+[node name="DamageOverlay" type="TextureRect" parent="HUD" unique_id=1722728946]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("CompressedTexture2D_choun")
+expand_mode = 3
+
+[node name="Top" type="HBoxContainer" parent="HUD" unique_id=330752450]
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.045
+offset_left = 2.0
+offset_top = 2.0
+offset_right = -2.0
+offset_bottom = 5.8399982
+grow_horizontal = 2
+size_flags_vertical = 0
+
+[node name="ExtractTimer" type="Label" parent="HUD/Top" unique_id=1198071951]
+layout_mode = 2
+size_flags_horizontal = 6
+theme_override_fonts/font = ExtResource("5_trceg")
+theme_override_font_sizes/font_size = 28
+text = "7:00"
+
+[node name="EffectsList" type="VBoxContainer" parent="HUD" unique_id=852097186]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 56.0
+offset_bottom = 192.0
+size_flags_horizontal = 2
+size_flags_vertical = 0
+
+[node name="Bleeding" type="TextureRect" parent="HUD/EffectsList" unique_id=1309767797]
+visible = false
+layout_mode = 2
+texture = ExtResource("4_tefeu")
+expand_mode = 4
+stretch_mode = 5
+
+[node name="Burn" type="TextureRect" parent="HUD/EffectsList" unique_id=2055051835]
+visible = false
+layout_mode = 2
+texture = ExtResource("6_choun")
+expand_mode = 4
+stretch_mode = 5
+
+[node name="Infection" type="TextureRect" parent="HUD/EffectsList" unique_id=8764133]
+visible = false
+layout_mode = 2
+texture = ExtResource("5_o6xl0")
+expand_mode = 4
+stretch_mode = 5
+
+[node name="Radiation" type="TextureRect" parent="HUD/EffectsList" unique_id=1951667046]
+visible = false
+layout_mode = 2
+texture = ExtResource("8_ya4ey")
+expand_mode = 4
+stretch_mode = 4
+
+[node name="Exposure" type="TextureRect" parent="HUD/EffectsList" unique_id=1359332010]
+visible = false
+layout_mode = 2
+texture = ExtResource("9_eb6dy")
+expand_mode = 4
+stretch_mode = 4
+
+[node name="Left" type="VBoxContainer" parent="HUD" unique_id=1956838641]
+anchors_preset = -1
+anchor_top = 0.84200007
+anchor_right = 0.18100001
+anchor_bottom = 0.91200006
+offset_left = 2.0
+offset_top = 0.11993408
+offset_right = -1.5120087
+offset_bottom = 0.3199463
+grow_vertical = 0
+size_flags_vertical = 10
+
+[node name="PickupFeed" type="Label" parent="HUD/Left" unique_id=907468749]
+layout_mode = 2
+size_flags_vertical = 10
+theme_override_fonts/font = ExtResource("5_trceg")
+
+[node name="Bottom" type="HBoxContainer" parent="HUD" unique_id=1569387418]
+anchors_preset = -1
+anchor_left = 0.81900007
+anchor_top = 0.81200004
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -0.32006836
+offset_top = 0.3199463
+offset_right = -34.624023
+offset_bottom = -10.567993
+grow_horizontal = 0
+grow_vertical = 0
+
+[node name="HandEQ" type="PanelContainer" parent="HUD/Bottom" unique_id=1105655449]
+clip_contents = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HUD/Bottom/HandEQ" unique_id=547560238]
+clip_contents = true
+layout_mode = 2
+
+[node name="WeaponIcon" type="TextureRect" parent="HUD/Bottom/HandEQ/VBoxContainer" unique_id=1565719852]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 5.0
+expand_mode = 3
+stretch_mode = 5
+
+[node name="AmmoLabel" type="Label" parent="HUD/Bottom/HandEQ/VBoxContainer" unique_id=312424210]
+layout_mode = 2
+size_flags_vertical = 10
+theme_override_fonts/font = ExtResource("5_trceg")
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+text_overrun_behavior = 4
+
+[node name="HealthBar" type="TextureProgressBar" parent="HUD" unique_id=1792563735]
+offset_left = 1255.624
+offset_top = 432.0
+offset_right = 1271.624
+offset_bottom = 632.0
+size_flags_horizontal = 8
+fill_mode = 3
+texture_under = SubResource("GradientTexture2D_o6xl0")
+texture_progress = SubResource("GradientTexture2D_tipki")
+
+[node name="ActionLabel" type="Label" parent="HUD" unique_id=2116056622]
+visible = false
+anchors_preset = -1
+anchor_top = 0.938
+anchor_right = 0.16700001
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = 0.17596436
+offset_right = -0.38401794
+offset_bottom = -8.0
+grow_vertical = 0
+size_flags_vertical = 8
+theme_override_fonts/font = ExtResource("5_trceg")
+theme_override_font_sizes/font_size = 32
+text = "accion"
+
+[node name="ChatLog" type="VBoxContainer" parent="HUD" unique_id=1803097949]
+anchors_preset = -1
+anchor_left = 0.006
+anchor_top = 0.3
+anchor_right = 0.25
+anchor_bottom = 0.5
+offset_left = 0.3199997
+
+[node name="Shader" type="CanvasLayer" parent="." unique_id=1025153569]
+layer = 2
+
+[node name="ColorRect" type="ColorRect" parent="Shader" unique_id=1508121718]
+material = SubResource("ShaderMaterial_eb6dy")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+color = Color(0.42473072, 0.50322455, 0.5163184, 1)

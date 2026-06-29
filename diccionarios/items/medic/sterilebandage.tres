@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MedicResource" format=3 uid="uid://bqjl78ue3jnya"]
+
+[ext_resource type="Texture2D" uid="uid://fo60qfcbno46" path="res://sprites/items/medic/sterile_bendage.png" id="1_2ijb3"]
+[ext_resource type="Script" uid="uid://gs4kob36aek6" path="res://diccionarios/items/medic/MedicResource.cs" id="1_lfqmr"]
+
+[resource]
+script = ExtResource("1_lfqmr")
+HealAmount = 45.0
+HealDuration = 10.0
+ItemName = "Sterile Bandage"
+ItemID = "STERILE_BANDAGE"
+Icon = ExtResource("1_2ijb3")
+Value = 60
+metadata/_custom_type_script = "uid://gs4kob36aek6"

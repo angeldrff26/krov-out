@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://d4jvdjduro74w"]
+
+[ext_resource type="Script" uid="uid://b0twwn0k3lchn" path="res://npcs/scripts/NPC.cs" id="1_nqgrm"]
+[ext_resource type="Script" uid="uid://fp0mo47uhyxw" path="res://npcs/scripts/TradeComponent.cs" id="2_6qci5"]
+[ext_resource type="Texture2D" uid="uid://bwtokuhur0m7r" path="res://sprites/NPCs/Markets/Joseph.png" id="2_36oqu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3vlug"]
+atlas = ExtResource("2_36oqu")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j62yh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3vlug")
+}],
+"loop": true,
+"name": &"comerciante_joseph",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_nqgrm"]
+radius = 8.062258
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6qci5"]
+radius = 17.029387
+
+[node name="NPC" type="CharacterBody2D" unique_id=119222372]
+collision_layer = 32
+script = ExtResource("1_nqgrm")
+
+[node name="Visuals" type="AnimatedSprite2D" parent="." unique_id=1957988675]
+sprite_frames = SubResource("SpriteFrames_j62yh")
+animation = &"comerciante_joseph"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=492413141]
+shape = SubResource("CircleShape2D_nqgrm")
+
+[node name="InteractionArea" type="Area2D" parent="." unique_id=1199756205]
+collision_layer = 128
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1963304353]
+shape = SubResource("CircleShape2D_6qci5")
+
+[node name="Component_Manager" type="Node" parent="." unique_id=367602787]
+
+[node name="TradeComponent" type="Node" parent="Component_Manager" unique_id=368340063]
+script = ExtResource("2_6qci5")
+
+[node name="QuestComponent" type="Node" parent="Component_Manager" unique_id=416254046]
+
+[node name="MercenaryComponent" type="Node" parent="Component_Manager" unique_id=2122839876]

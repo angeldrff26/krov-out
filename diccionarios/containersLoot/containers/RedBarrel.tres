@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ContainerResource" format=3 uid="uid://yqm3c8jhira4"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_o833e"]
+[ext_resource type="Resource" uid="uid://3d1k4jppml5g" path="res://diccionarios/containersLoot/loot/ammo/ammolightLoot.tres" id="2_4wvbk"]
+[ext_resource type="Script" uid="uid://ctbms4de8hu8r" path="res://diccionarios/scriptsresource/ContainerResource.cs" id="2_wrgd4"]
+[ext_resource type="Resource" uid="uid://cjqddbqxry43k" path="res://diccionarios/containersLoot/loot/ammo/ammoheavy.tres" id="3_rd67c"]
+[ext_resource type="Texture2D" uid="uid://cnhmdum6xq634" path="res://sprites/containers/RedBarrel.png" id="3_s60th"]
+[ext_resource type="Resource" uid="uid://dsjxcllslfgde" path="res://diccionarios/containersLoot/loot/ammo/ammoshells.tres" id="4_yq1kc"]
+[ext_resource type="Resource" uid="uid://ddwmiqhg3jobq" path="res://diccionarios/containersLoot/loot/medic/antidoteLoot.tres" id="5_yq1kc"]
+[ext_resource type="Resource" uid="uid://giny2eyppvnf" path="res://diccionarios/containersLoot/loot/GenericItems/FuelLoot.tres" id="6_sphpe"]
+[ext_resource type="Resource" uid="uid://cudlvtc40fpbf" path="res://diccionarios/containersLoot/loot/GenericItems/TJGreenLoot.tres" id="7_7x0fa"]
+
+[resource]
+script = ExtResource("2_wrgd4")
+ContainerName = "RedBarrel"
+Sprite = ExtResource("3_s60th")
+LootTable = Array[ExtResource("1_o833e")]([ExtResource("2_4wvbk"), ExtResource("3_rd67c"), ExtResource("4_yq1kc"), ExtResource("5_yq1kc"), ExtResource("6_sphpe"), ExtResource("7_7x0fa")])
+metadata/_custom_type_script = "uid://ctbms4de8hu8r"

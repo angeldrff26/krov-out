@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="ZombieResource" format=3 uid="uid://cusxnxhbxad1s"]
+
+[ext_resource type="Script" uid="uid://c13nriga4u18t" path="res://diccionarios/zombies/ZombieResource.cs" id="1_kn22o"]
+
+[resource]
+script = ExtResource("1_kn22o")
+VidaMax = 100.0
+CooldownAtaque = 1.0

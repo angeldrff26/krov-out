@@ -1,0 +1,266 @@
+[gd_scene format=3 uid="uid://b38jc6wdh4qx3"]
+
+[ext_resource type="Shader" uid="uid://ccg3lmycpom7o" path="res://shaders/visualaspect.gdshader" id="1_3d7mw"]
+[ext_resource type="Script" uid="uid://j0lkpl6vfaog" path="res://scripts/ControlPartidas.cs" id="1_7qhox"]
+[ext_resource type="FontFile" uid="uid://b4y6fbk0jjj2j" path="res://fonts/m5x7.ttf" id="2_47wkb"]
+[ext_resource type="Shader" uid="uid://cyx802jku2u0i" path="res://shaders/effectsmbient.gdshader" id="2_ql53u"]
+[ext_resource type="Texture2D" uid="uid://oxe7fv2ct7ed" path="res://sprites/ui/freeimg.png" id="4_7qhox"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_nmt6d"]
+noise_type = 0
+seed = 1
+frequency = 0.004
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_xb6ls"]
+width = 1280
+height = 640
+noise = SubResource("FastNoiseLite_nmt6d")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5eqn0"]
+shader = ExtResource("2_ql53u")
+shader_parameter/noise_texture = SubResource("NoiseTexture2D_xb6ls")
+shader_parameter/toxic_color = Color(0.8295282, 0.91002864, 0.9971927, 1)
+shader_parameter/color_intensity = 0.090000004275
+shader_parameter/noise_intensity = 0.050000002375
+shader_parameter/noise_speed = Vector2(0.04, 0.03)
+shader_parameter/vignette_intensity = 0.650000030875
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ql53u"]
+bg_color = Color(0.38431373, 0, 0, 0.38039216)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nmt6d"]
+bg_color = Color(0.3621447, 2.5238562e-06, 1.5161187e-06, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5eqn0"]
+bg_color = Color(1, 1, 1, 0.27450982)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_47wkb"]
+bg_color = Color(0.38431373, 0, 0, 0.38039216)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7qhox"]
+bg_color = Color(0.3621447, 2.5238562e-06, 1.5161187e-06, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gvth5"]
+bg_color = Color(1, 1, 1, 0.27450982)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_7qhox"]
+shader = ExtResource("1_3d7mw")
+
+[node name="ControlPartidas" type="Control" unique_id=546329085]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7qhox")
+
+[node name="ambientEffect" type="ColorRect" parent="." unique_id=790487164]
+material = SubResource("ShaderMaterial_5eqn0")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Ranuras" type="HBoxContainer" parent="." unique_id=1141919958]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.1
+anchor_top = 0.2
+anchor_right = 0.90000004
+anchor_bottom = 0.8
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Ranura1" type="VBoxContainer" parent="Ranuras" unique_id=1374668572]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Dia" type="Label" parent="Ranuras/Ranura1" unique_id=983502624]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_47wkb")
+theme_override_font_sizes/font_size = 32
+text = "x day"
+horizontal_alignment = 1
+
+[node name="Borrar1" type="Button" parent="Ranuras/Ranura1" unique_id=293695417]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_47wkb")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_ql53u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nmt6d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5eqn0")
+text = "B O R R A R"
+
+[node name="ImgGuardado" type="TextureRect" parent="Ranuras/Ranura1" unique_id=237272438]
+layout_mode = 2
+texture = ExtResource("4_7qhox")
+expand_mode = 4
+stretch_mode = 5
+
+[node name="Play1" type="Button" parent="Ranuras/Ranura1" unique_id=1446938604]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_47wkb")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_ql53u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nmt6d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5eqn0")
+text = "P L A Y"
+
+[node name="Ranura2" type="VBoxContainer" parent="Ranuras" unique_id=1726202789]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Dia" type="Label" parent="Ranuras/Ranura2" unique_id=261284927]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_47wkb")
+theme_override_font_sizes/font_size = 32
+text = "x day"
+horizontal_alignment = 1
+
+[node name="Borrar2" type="Button" parent="Ranuras/Ranura2" unique_id=1663118576]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_47wkb")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_ql53u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nmt6d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5eqn0")
+text = "B O R R A R"
+
+[node name="ImgGuardado" type="TextureRect" parent="Ranuras/Ranura2" unique_id=198258412]
+layout_mode = 2
+texture = ExtResource("4_7qhox")
+expand_mode = 4
+stretch_mode = 5
+
+[node name="Play2" type="Button" parent="Ranuras/Ranura2" unique_id=1577150850]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_47wkb")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_ql53u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nmt6d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5eqn0")
+text = "P L A Y"
+
+[node name="Ranura3" type="VBoxContainer" parent="Ranuras" unique_id=1860293471]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Dia" type="Label" parent="Ranuras/Ranura3" unique_id=1368196166]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_47wkb")
+theme_override_font_sizes/font_size = 32
+text = "x day"
+horizontal_alignment = 1
+
+[node name="Borrar3" type="Button" parent="Ranuras/Ranura3" unique_id=124091736]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_47wkb")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_ql53u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nmt6d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5eqn0")
+text = "B O R R A R"
+
+[node name="ImgGuardado" type="TextureRect" parent="Ranuras/Ranura3" unique_id=337171875]
+layout_mode = 2
+texture = ExtResource("4_7qhox")
+expand_mode = 4
+stretch_mode = 5
+
+[node name="Play3" type="Button" parent="Ranuras/Ranura3" unique_id=1171650555]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_47wkb")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_ql53u")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_nmt6d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_5eqn0")
+text = "P L A Y"
+
+[node name="Atras" type="Button" parent="." unique_id=1463755753]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = 32.0
+offset_right = -1088.0
+offset_bottom = -580.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_47wkb")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_47wkb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7qhox")
+theme_override_styles/hover = SubResource("StyleBoxFlat_gvth5")
+text = "B A C K
+"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2094839149]
+z_index = -1
+material = SubResource("ShaderMaterial_7qhox")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+color = Color(0.5738447, 0.6549655, 0.6712227, 1)

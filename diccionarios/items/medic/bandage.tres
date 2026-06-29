@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="MedicResource" format=3 uid="uid://vl0lw6oif04r"]
+
+[ext_resource type="Script" uid="uid://gs4kob36aek6" path="res://diccionarios/items/medic/MedicResource.cs" id="1_132qn"]
+[ext_resource type="Texture2D" uid="uid://cf4akno80fek4" path="res://sprites/items/medic/vendas.png" id="1_pm6se"]
+
+[resource]
+script = ExtResource("1_132qn")
+ItemName = "Bandage"
+ItemID = "BANDAGE"
+Icon = ExtResource("1_pm6se")
+Value = 30
+metadata/_custom_type_script = "uid://gs4kob36aek6"

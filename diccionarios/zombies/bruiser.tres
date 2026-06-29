@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ZombieResource" format=3 uid="uid://beg5mqktxp2rj"]
+
+[ext_resource type="Script" uid="uid://c13nriga4u18t" path="res://diccionarios/zombies/ZombieResource.cs" id="1_ylsdu"]
+
+[resource]
+script = ExtResource("1_ylsdu")
+AnimID = "bruiser"
+VidaMax = 200.0
+VelocidadPerseguir = 48.0
+ProtSangrado = 0.5
+ProtRadiacion = 0.8
+"DañoGolpe" = 12.0
+"DañoMordida" = 30.0
+ProbInfectar = 0.5
+Vampirismo = true
+PesoSpawn = 8
+metadata/_custom_type_script = "uid://c13nriga4u18t"

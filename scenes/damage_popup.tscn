@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cxjy21eolq42o"]
+
+[ext_resource type="Script" uid="uid://dt4h16iw6vbs7" path="res://scripts/DamagePopup.cs" id="1_m8tyv"]
+
+[node name="DamagePopup" type="Label" unique_id=1980821601]
+texture_filter = 3
+theme_override_font_sizes/font_size = 6
+text = "122"
+script = ExtResource("1_m8tyv")

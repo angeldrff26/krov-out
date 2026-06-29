@@ -1,0 +1,271 @@
+[gd_scene format=3 uid="uid://dupam6n3sn1h0"]
+
+[ext_resource type="Script" uid="uid://4hx3ib5wcw4p" path="res://player/Player.cs" id="1_qjkh3"]
+[ext_resource type="Texture2D" uid="uid://gj74j5al5o54" path="res://sprites/player/playerbase.png" id="1_yw30f"]
+[ext_resource type="Resource" uid="uid://3pfrn7fj8b17" path="res://player/PlayerBaseStats.tres" id="2_boad6"]
+[ext_resource type="Texture2D" uid="uid://5awbc7ybchr0" path="res://sprites/player/playerequipgun.png" id="2_qjkh3"]
+[ext_resource type="AudioStream" uid="uid://t1nxuoshckqu" path="res://sound/caminar/concreto y bunker/Paso1C.wav" id="3_g4c7l"]
+[ext_resource type="Texture2D" uid="uid://br2xadfd8n3at" path="res://sprites/player/playerequipshotgun1.png" id="3_g6k8r"]
+[ext_resource type="Texture2D" uid="uid://buwbyixitcske" path="res://sprites/player/playerequipsmg.png" id="4_boad6"]
+[ext_resource type="AudioStream" uid="uid://b5jlbxqoxjthj" path="res://sound/caminar/concreto y bunker/Paso2C.wav" id="4_knn7v"]
+[ext_resource type="AudioStream" uid="uid://c2fsa60rbimro" path="res://sound/caminar/concreto y bunker/Paso3C.wav" id="5_7pqkx"]
+[ext_resource type="AudioStream" uid="uid://14vkpguuk4ut" path="res://sound/caminar/concreto y bunker/Paso4C.wav" id="6_uw77l"]
+[ext_resource type="Script" uid="uid://c11rrxmdtw6yu" path="res://player/HealthComponent.cs" id="7_boad6"]
+[ext_resource type="AudioStream" uid="uid://ddu0x24typv0a" path="res://sound/caminar/concreto y bunker/Paso5C.wav" id="7_rptt4"]
+[ext_resource type="AudioStream" uid="uid://vxo5icqgkwwe" path="res://sound/caminar/pasto/PASO1.wav" id="8_r7pn3"]
+[ext_resource type="Script" uid="uid://5mg5s3kpk0l7" path="res://player/PlayerInventory.cs" id="8_rgyib"]
+[ext_resource type="AudioStream" uid="uid://bdkrvbugpq3av" path="res://sound/caminar/pasto/PASO2.wav" id="9_b8hi5"]
+[ext_resource type="Shader" uid="uid://ccg3lmycpom7o" path="res://shaders/visualaspect.gdshader" id="9_hg6s5"]
+[ext_resource type="AudioStream" uid="uid://dapf4vm20nrcp" path="res://sound/caminar/pasto/PASO3.wav" id="10_2uvqg"]
+[ext_resource type="AudioStream" uid="uid://ut7h63l4bj30" path="res://sound/caminar/pasto/PASO4.wav" id="11_1s1yo"]
+[ext_resource type="AudioStream" uid="uid://bkt6p5uswjp6h" path="res://sound/caminar/pasto/PASO5.wav" id="12_5ejfk"]
+[ext_resource type="AudioStream" uid="uid://8qm0tf5h8bk4" path="res://sound/caminar/tierra/PASO1T.wav" id="13_jd2rm"]
+[ext_resource type="AudioStream" uid="uid://dkbqkvi5cbln0" path="res://sound/caminar/tierra/PASO2T.wav" id="14_q28gw"]
+[ext_resource type="AudioStream" uid="uid://de1cfpbcyymfm" path="res://sound/caminar/tierra/PASO3T.wav" id="15_ge24q"]
+[ext_resource type="AudioStream" uid="uid://b5igfbcr1x0j4" path="res://sound/caminar/tierra/PASO4T.wav" id="16_pnw6m"]
+[ext_resource type="AudioStream" uid="uid://barefdmprvryh" path="res://sound/caminar/tierra/PASO5T.wav" id="17_1so5t"]
+[ext_resource type="AudioStream" uid="uid://nxtft0gewv60" path="res://sound/disparos/ReloadWeapon.mp3" id="18_knn7v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8t03j"]
+atlas = ExtResource("2_qjkh3")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hg6s5"]
+atlas = ExtResource("1_yw30f")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2ieo8"]
+atlas = ExtResource("3_g6k8r")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ebec5"]
+atlas = ExtResource("4_boad6")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tqiix"]
+atlas = ExtResource("2_qjkh3")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e7oew"]
+atlas = ExtResource("2_qjkh3")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c35mf"]
+atlas = ExtResource("2_qjkh3")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_65viv"]
+atlas = ExtResource("2_qjkh3")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yllr7"]
+atlas = ExtResource("1_yw30f")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kb6p2"]
+atlas = ExtResource("1_yw30f")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wodsf"]
+atlas = ExtResource("1_yw30f")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_32hag"]
+atlas = ExtResource("1_yw30f")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x7c3f"]
+atlas = ExtResource("3_g6k8r")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bjvpn"]
+atlas = ExtResource("3_g6k8r")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7qer"]
+atlas = ExtResource("3_g6k8r")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g4c7l"]
+atlas = ExtResource("3_g6k8r")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_knn7v"]
+atlas = ExtResource("4_boad6")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7pqkx"]
+atlas = ExtResource("4_boad6")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uw77l"]
+atlas = ExtResource("4_boad6")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rptt4"]
+atlas = ExtResource("4_boad6")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r7pn3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8t03j")
+}],
+"loop": true,
+"name": &"idle_kilo-9",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hg6s5")
+}],
+"loop": true,
+"name": &"idle_none",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2ieo8")
+}],
+"loop": true,
+"name": &"idle_shotgun",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ebec5")
+}],
+"loop": true,
+"name": &"idle_smg",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tqiix")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e7oew")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c35mf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_65viv")
+}],
+"loop": true,
+"name": &"walk_kilo-9",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yllr7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kb6p2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wodsf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_32hag")
+}],
+"loop": true,
+"name": &"walk_none",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x7c3f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bjvpn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s7qer")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g4c7l")
+}],
+"loop": true,
+"name": &"walk_shotgun",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_knn7v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7pqkx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uw77l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rptt4")
+}],
+"loop": true,
+"name": &"walk_smg",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rgyib"]
+radius = 8.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8t03j"]
+shader = ExtResource("9_hg6s5")
+
+[sub_resource type="Gradient" id="Gradient_boad6"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_rgyib"]
+gradient = SubResource("Gradient_boad6")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.8, 0.2)
+metadata/_snap_enabled = true
+
+[node name="Player" type="CharacterBody2D" unique_id=7750623 node_paths=PackedStringArray("PlayerCamera")]
+z_index = 1
+collision_mask = 255
+script = ExtResource("1_qjkh3")
+Stats = ExtResource("2_boad6")
+PlayerCamera = NodePath("PlayerCamera")
+PasosConcreto = Array[AudioStream]([ExtResource("3_g4c7l"), ExtResource("4_knn7v"), ExtResource("5_7pqkx"), ExtResource("6_uw77l"), ExtResource("7_rptt4")])
+PasosPasto = Array[AudioStream]([ExtResource("8_r7pn3"), ExtResource("9_b8hi5"), ExtResource("10_2uvqg"), ExtResource("11_1s1yo"), ExtResource("12_5ejfk")])
+PasosTierra = Array[AudioStream]([ExtResource("13_jd2rm"), ExtResource("14_q28gw"), ExtResource("15_ge24q"), ExtResource("16_pnw6m"), ExtResource("17_1so5t")])
+SonidoRecargaGeneral = ExtResource("18_knn7v")
+
+[node name="PlayerCamera" type="Camera2D" parent="." unique_id=545565312]
+zoom = Vector2(3, 3)
+limit_left = -1312
+limit_top = -544
+limit_right = 5248
+limit_bottom = 4160
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1218181603]
+sprite_frames = SubResource("SpriteFrames_r7pn3")
+animation = &"walk_none"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=314780366]
+shape = SubResource("CircleShape2D_rgyib")
+
+[node name="HealthComponent" type="Node" parent="." unique_id=87242969]
+script = ExtResource("7_boad6")
+
+[node name="PlayerInventory" type="Node" parent="." unique_id=1362493111]
+script = ExtResource("8_rgyib")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1713794183]
+material = SubResource("ShaderMaterial_8t03j")
+position = Vector2(4.7683716e-07, 2.2737368e-13)
+scale = Vector2(5.4218745, 5.3125)
+energy = 0.25
+range_z_min = -128
+range_z_max = 128
+shadow_enabled = true
+shadow_filter = 2
+texture = SubResource("GradientTexture2D_rgyib")
+
+[node name="BulletSpawn" type="Marker2D" parent="." unique_id=1525269866]
+position = Vector2(16, 0)

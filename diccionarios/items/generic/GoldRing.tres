@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b6ahyjs128e86"]
+
+[ext_resource type="Script" uid="uid://cjydphlk4a2r7" path="res://diccionarios/items/ItemData.cs" id="1_hqemx"]
+[ext_resource type="Texture2D" uid="uid://ce5nnrk0xbl8e" path="res://sprites/items/genericItems/GoldRing.png" id="1_r0l1t"]
+
+[resource]
+script = ExtResource("1_hqemx")
+ItemName = "Gold Ring"
+ItemID = "GOLD_RING"
+Icon = ExtResource("1_r0l1t")
+Value = 120
+metadata/_custom_type_script = "uid://cjydphlk4a2r7"

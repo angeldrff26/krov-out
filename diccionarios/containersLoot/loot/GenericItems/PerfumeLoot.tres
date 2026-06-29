@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ContainerLootEntry" format=3 uid="uid://dy1mnaxjxnxff"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_74yn2"]
+[ext_resource type="Resource" uid="uid://dx1jvuoavwkf4" path="res://diccionarios/items/generic/Perfume.tres" id="1_bj14p"]
+
+[resource]
+script = ExtResource("1_74yn2")
+Item = ExtResource("1_bj14p")
+Chance = 0.75
+metadata/_custom_type_script = "uid://dp3tb1vskqro8"

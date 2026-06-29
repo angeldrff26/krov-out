@@ -1,0 +1,159 @@
+[gd_scene format=3 uid="uid://wkpx1ey8sote"]
+
+[ext_resource type="Script" uid="uid://cs425an1ptw5o" path="res://scripts/DeathScreen.cs" id="1_7ns25"]
+[ext_resource type="FontFile" uid="uid://b4y6fbk0jjj2j" path="res://fonts/m5x7.ttf" id="1_dwo6e"]
+[ext_resource type="Shader" uid="uid://ccg3lmycpom7o" path="res://shaders/visualaspect.gdshader" id="1_uyutr"]
+[ext_resource type="AudioStream" uid="uid://eidoljocarhg" path="res://sound/SFX/MUERTE.wav" id="4_7ns25"]
+
+[sub_resource type="Gradient" id="Gradient_dwo6e"]
+colors = PackedColorArray(0, 0, 0, 1, 0.07825612, 0.07825615, 0.07825609, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_mqh5l"]
+gradient = SubResource("Gradient_dwo6e")
+fill_from = Vector2(0.5, 1)
+fill_to = Vector2(0.5, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_itto5"]
+load_path = "res://.godot/imported/Effect_1.png-ac949477f4a2ef7162594661b54ce8a2.ctex"
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mqh5l"]
+bg_color = Color(0.101960786, 0.101960786, 0.101960786, 0.29411766)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uyutr"]
+bg_color = Color(0.38431373, 0, 0, 0.38039216)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dwo6e"]
+bg_color = Color(0.3621447, 2.5238562e-06, 1.5161187e-06, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_itto5"]
+bg_color = Color(1, 1, 1, 0.27450982)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_dwo6e"]
+shader = ExtResource("1_uyutr")
+
+[node name="death_screen" type="Control" unique_id=65300271]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7ns25")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1995854780]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_mqh5l")
+
+[node name="DamageOverlay" type="TextureRect" parent="." unique_id=701225437]
+modulate = Color(1, 1, 1, 0.88235295)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -78.22223
+offset_top = -48.0
+offset_right = 78.22217
+offset_bottom = 48.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("CompressedTexture2D_itto5")
+expand_mode = 3
+
+[node name="Label" type="Label" parent="." unique_id=1997598119]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.38000003
+anchor_top = 0.35000002
+anchor_right = 0.624
+anchor_bottom = 0.43300003
+offset_left = -0.4000244
+offset_top = -1.5258789e-05
+offset_right = 0.28082275
+offset_bottom = -0.120025635
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 38
+theme_override_styles/normal = SubResource("StyleBoxFlat_mqh5l")
+text = " Y O U   D E A T H "
+
+[node name="RachaLabel" type="Label" parent="." unique_id=1023347279]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.284
+anchor_top = 0.439
+anchor_right = 0.72
+anchor_bottom = 0.47200003
+offset_left = 167.47998
+offset_top = 17.039978
+offset_right = -170.60046
+offset_bottom = 16.919983
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.8245794, 0.8245794, 0.8245794, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 2
+theme_override_font_sizes/font_size = 14
+theme_override_styles/normal = SubResource("StyleBoxFlat_mqh5l")
+text = "YOU REACHED ? DAYS IN KROV"
+horizontal_alignment = 1
+
+[node name="Respawn" type="Button" parent="." unique_id=1279491536]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.44400004
+anchor_top = 0.587
+anchor_right = 0.55600005
+anchor_bottom = 0.63100004
+offset_left = 7.6799316
+offset_top = 0.32000732
+offset_right = -7.6800537
+offset_bottom = 0.15997314
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_dwo6e")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_uyutr")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dwo6e")
+theme_override_styles/hover = SubResource("StyleBoxFlat_itto5")
+text = " R E S P A W N "
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1285227805]
+material = SubResource("ShaderMaterial_dwo6e")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Muerte" type="AudioStreamPlayer" parent="." unique_id=2108735339]
+stream = ExtResource("4_7ns25")

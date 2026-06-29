@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://b58x4m1yhglci"]
+
+[ext_resource type="Texture2D" uid="uid://2lblos6c12ue" path="res://sprites/objects/decorative/city/Cars.png" id="1_eyisg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gxdjb"]
+size = Vector2(32, 83)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_eyisg"]
+polygon = PackedVector2Array(4, 28, 5, 30, 0, 44, -5, 30, -4, 28, -5, -24, -10, -24, -10, -27, -5, -27, 0, -42, 5, -27, 10, -27, 10, -24, 5, -24)
+
+[node name="Cars" type="StaticBody2D" unique_id=445390430]
+collision_mask = 9
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1139133574]
+light_mask = 2
+texture = ExtResource("1_eyisg")
+region_enabled = true
+region_rect = Rect2(10, 1, 44, 89)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=673563351]
+position = Vector2(0, -0.5)
+shape = SubResource("RectangleShape2D_gxdjb")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="." unique_id=33207049]
+occluder = SubResource("OccluderPolygon2D_eyisg")

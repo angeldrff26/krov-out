@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ContainerResource" format=3 uid="uid://cubno2mi808hh"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_ej1qy"]
+[ext_resource type="Resource" uid="uid://c4nm7yin26in1" path="res://diccionarios/containersLoot/loot/medic/bandageLoot.tres" id="2_g4ao4"]
+[ext_resource type="Script" uid="uid://ctbms4de8hu8r" path="res://diccionarios/scriptsresource/ContainerResource.cs" id="2_schgs"]
+[ext_resource type="Resource" uid="uid://c0appcqnux8k5" path="res://diccionarios/containersLoot/loot/medic/sterilebandageLoot.tres" id="3_rf057"]
+[ext_resource type="Resource" uid="uid://dgkqx1khqwbrv" path="res://diccionarios/containersLoot/loot/GenericItems/CigarretteBoxLoot.tres" id="4_da74u"]
+[ext_resource type="Texture2D" uid="uid://dcofeuol7cmbn" path="res://sprites/containers/GreenBarrel.png" id="5_oesoy"]
+[ext_resource type="Resource" uid="uid://ddwmiqhg3jobq" path="res://diccionarios/containersLoot/loot/medic/antidoteLoot.tres" id="5_rf057"]
+
+[resource]
+script = ExtResource("2_schgs")
+ContainerName = "GreenBarrel"
+Sprite = ExtResource("5_oesoy")
+LootTable = Array[ExtResource("1_ej1qy")]([ExtResource("2_g4ao4"), ExtResource("3_rf057"), ExtResource("4_da74u"), ExtResource("5_rf057")])
+metadata/_custom_type_script = "uid://ctbms4de8hu8r"

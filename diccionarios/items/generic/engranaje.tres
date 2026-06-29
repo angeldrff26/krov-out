@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bcyb4me6yijv1"]
+
+[ext_resource type="Texture2D" uid="uid://wnufiw0eyyjh" path="res://sprites/items/genericItems/engranaje.png" id="1_k8knk"]
+[ext_resource type="Script" uid="uid://cjydphlk4a2r7" path="res://diccionarios/items/ItemData.cs" id="1_ofwue"]
+
+[resource]
+script = ExtResource("1_ofwue")
+ItemName = "Engranajes"
+ItemID = "ENGRANAJES"
+Icon = ExtResource("1_k8knk")
+Value = 10
+StackMax = 0
+metadata/_custom_type_script = "uid://cjydphlk4a2r7"

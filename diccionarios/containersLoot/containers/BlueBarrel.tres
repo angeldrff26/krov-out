@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ContainerResource" format=3 uid="uid://b80yap32pk26n"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_nid0u"]
+[ext_resource type="Resource" uid="uid://3d1k4jppml5g" path="res://diccionarios/containersLoot/loot/ammo/ammolightLoot.tres" id="2_oo8cb"]
+[ext_resource type="Script" uid="uid://ctbms4de8hu8r" path="res://diccionarios/scriptsresource/ContainerResource.cs" id="2_pemmq"]
+[ext_resource type="Resource" uid="uid://c4nm7yin26in1" path="res://diccionarios/containersLoot/loot/medic/bandageLoot.tres" id="3_k3fw8"]
+[ext_resource type="Resource" uid="uid://c0appcqnux8k5" path="res://diccionarios/containersLoot/loot/medic/sterilebandageLoot.tres" id="4_v3r6s"]
+[ext_resource type="Resource" uid="uid://q3dl6ndk81wc" path="res://diccionarios/containersLoot/loot/weapons/kilo-9Loot.tres" id="5_omt40"]
+[ext_resource type="Texture2D" uid="uid://cooee7r5da423" path="res://sprites/containers/BlueBarrel.png" id="6_5glk4"]
+[ext_resource type="Resource" uid="uid://4px7aopujlip" path="res://diccionarios/containersLoot/loot/GenericItems/batteryLoot.tres" id="6_k3fw8"]
+[ext_resource type="Resource" uid="uid://cmuwjghu7av4r" path="res://diccionarios/containersLoot/loot/GenericItems/EngranajesLoot.tres" id="7_v3r6s"]
+
+[resource]
+script = ExtResource("2_pemmq")
+ContainerName = "Blue Barrel"
+Sprite = ExtResource("6_5glk4")
+LootTable = Array[ExtResource("1_nid0u")]([ExtResource("2_oo8cb"), ExtResource("3_k3fw8"), ExtResource("4_v3r6s"), ExtResource("5_omt40"), ExtResource("6_k3fw8"), ExtResource("7_v3r6s")])
+metadata/_custom_type_script = "uid://ctbms4de8hu8r"

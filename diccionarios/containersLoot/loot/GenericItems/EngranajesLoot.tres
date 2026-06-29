@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ContainerLootEntry" format=3 uid="uid://cmuwjghu7av4r"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_d00mi"]
+[ext_resource type="Resource" uid="uid://bcyb4me6yijv1" path="res://diccionarios/items/generic/engranaje.tres" id="1_mvi24"]
+
+[resource]
+script = ExtResource("1_d00mi")
+Item = ExtResource("1_mvi24")
+Chance = 0.2
+MaxQty = 3
+metadata/_custom_type_script = "uid://dp3tb1vskqro8"

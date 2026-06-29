@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cmyglyagpxxa0"]
+
+[ext_resource type="Script" uid="uid://di2ushmsj2dk3" path="res://scripts/BunkerStorage.cs" id="1_sij67"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vic5e"]
+radius = 16.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sij67"]
+size = Vector2(24, 20)
+
+[node name="BunkerStorage" type="Area2D" unique_id=583778727]
+collision_layer = 128
+collision_mask = 2
+script = ExtResource("1_sij67")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=763166784]
+shape = SubResource("CircleShape2D_vic5e")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1384511766]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1997397290]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1109108625]
+shape = SubResource("RectangleShape2D_sij67")

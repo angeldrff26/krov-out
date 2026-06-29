@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cq0ghae8v3aqo"]
+
+[ext_resource type="Texture2D" uid="uid://ch2d6ou2uwuhd" path="res://sprites/objects/decorative/natural/arbolrealistic.png" id="1_ut0oq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_25kfi"]
+radius = 8.062258
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_ut0oq"]
+polygon = PackedVector2Array(0, -8, -8, 0, 0, 8, 8, 0)
+
+[node name="arbol" type="StaticBody2D" unique_id=1657839002]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1675565478]
+light_mask = 2
+z_index = 5
+texture = ExtResource("1_ut0oq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=372525478]
+shape = SubResource("CircleShape2D_25kfi")
+
+[node name="LightOccluder2D" type="LightOccluder2D" parent="." unique_id=1752491474]
+occluder = SubResource("OccluderPolygon2D_ut0oq")

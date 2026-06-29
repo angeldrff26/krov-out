@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ZombieResource" format=3 uid="uid://itkq5b34dc2i"]
+
+[ext_resource type="Script" uid="uid://c13nriga4u18t" path="res://diccionarios/zombies/ZombieResource.cs" id="1_xk7b8"]
+
+[resource]
+script = ExtResource("1_xk7b8")
+AnimID = "errante"
+VidaMax = 65.0
+VelocidadBase = 40.0
+VelocidadPerseguir = 70.0
+"DañoGolpe" = 6.0
+"DañoMordida" = 12.0
+ProbMordida = 0.8
+ProbInfectar = 0.15
+CooldownAtaque = 0.5
+PesoSpawn = 6
+metadata/_custom_type_script = "uid://c13nriga4u18t"

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ContainerLootEntry" format=3 uid="uid://3d1k4jppml5g"]
+
+[ext_resource type="Resource" uid="uid://bimljo2tbxkeb" path="res://diccionarios/items/ammo/light_ammo.tres" id="1_wcsx1"]
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="2_4kp2r"]
+
+[resource]
+script = ExtResource("2_4kp2r")
+Item = ExtResource("1_wcsx1")
+Chance = 0.15
+MaxQty = 2
+metadata/_custom_type_script = "uid://dp3tb1vskqro8"

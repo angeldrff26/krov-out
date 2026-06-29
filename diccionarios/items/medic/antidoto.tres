@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MedicResource" format=3 uid="uid://ixfd7ct3yalm"]
+
+[ext_resource type="Texture2D" uid="uid://b2fcopqevcib6" path="res://sprites/items/genericItems/antidoto.png" id="1_dr1gw"]
+[ext_resource type="Script" uid="uid://gs4kob36aek6" path="res://diccionarios/items/medic/MedicResource.cs" id="1_yoxhm"]
+
+[resource]
+script = ExtResource("1_yoxhm")
+Tipo = 2
+ItemName = "Antidote"
+ItemID = "ANTIDOTE"
+Icon = ExtResource("1_dr1gw")
+Value = 100
+StackMax = 0
+metadata/_custom_type_script = "uid://gs4kob36aek6"

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="WeaponResource" format=3 uid="uid://bf8fvw7ueriq0"]
+
+[ext_resource type="AudioStream" uid="uid://c1h6wkadw2a2t" path="res://sound/disparos/lightshot.ogg" id="1_p7scf"]
+[ext_resource type="Script" uid="uid://ch5a4v07ybcan" path="res://diccionarios/items/weapons/WeaponResource.cs" id="1_spmdq"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_p7scf"]
+load_path = "res://.godot/imported/kilo-9.png-e9123eb36788f4a29cd70037b145c8ac.ctex"
+
+[resource]
+script = ExtResource("1_spmdq")
+SonidoDisparo = ExtResource("1_p7scf")
+AnimID = "kilo-9"
+Damage = 8
+CritDamage = 12
+Distance = 190.0
+RequiredAmmo = 0
+AmmoCapacity = 14
+ItemName = "Kilo-9"
+ItemID = "KILO_9"
+Icon = SubResource("CompressedTexture2D_p7scf")
+Value = 200
+StackMax = 1
+metadata/_custom_type_script = "uid://ch5a4v07ybcan"

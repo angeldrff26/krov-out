@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ContainerResource" format=3 uid="uid://ciy2a0gpc1l2e"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_j26iy"]
+[ext_resource type="Script" uid="uid://ctbms4de8hu8r" path="res://diccionarios/scriptsresource/ContainerResource.cs" id="2_ug3au"]
+[ext_resource type="Texture2D" uid="uid://dhqrjsg3qsab" path="res://sprites/containers/cardboardBox.png" id="3_mdvkq"]
+[ext_resource type="Resource" uid="uid://c4nm7yin26in1" path="res://diccionarios/containersLoot/loot/medic/bandageLoot.tres" id="4_i0tms"]
+[ext_resource type="Resource" uid="uid://csumnbptm633c" path="res://diccionarios/containersLoot/loot/GenericItems/GenericWatchLoot.tres" id="5_sy5xq"]
+[ext_resource type="Resource" uid="uid://bv3uakmilonph" path="res://diccionarios/containersLoot/loot/GenericItems/OldMegazineLoot.tres" id="6_sy5xq"]
+[ext_resource type="Resource" uid="uid://4px7aopujlip" path="res://diccionarios/containersLoot/loot/GenericItems/batteryLoot.tres" id="7_5dts7"]
+[ext_resource type="Resource" uid="uid://dgkqx1khqwbrv" path="res://diccionarios/containersLoot/loot/GenericItems/CigarretteBoxLoot.tres" id="7_xdlpn"]
+[ext_resource type="Resource" uid="uid://dy1mnaxjxnxff" path="res://diccionarios/containersLoot/loot/GenericItems/PerfumeLoot.tres" id="8_5dts7"]
+[ext_resource type="Resource" uid="uid://cmuwjghu7av4r" path="res://diccionarios/containersLoot/loot/GenericItems/EngranajesLoot.tres" id="8_esvsv"]
+
+[resource]
+script = ExtResource("2_ug3au")
+ContainerName = "Cardboard Box"
+Sprite = ExtResource("3_mdvkq")
+LootTable = Array[ExtResource("1_j26iy")]([ExtResource("4_i0tms"), ExtResource("5_sy5xq"), ExtResource("6_sy5xq"), ExtResource("7_xdlpn"), ExtResource("8_5dts7"), ExtResource("7_5dts7"), ExtResource("8_esvsv")])
+metadata/_custom_type_script = "uid://ctbms4de8hu8r"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="ContainerResource" format=3 uid="uid://bccdknx5802iy"]
+
+[ext_resource type="Script" uid="uid://dp3tb1vskqro8" path="res://diccionarios/scriptsresource/ContainerLootEntry.cs" id="1_4b07f"]
+[ext_resource type="Script" uid="uid://ctbms4de8hu8r" path="res://diccionarios/scriptsresource/ContainerResource.cs" id="2_5p5pl"]
+[ext_resource type="Resource" uid="uid://q3dl6ndk81wc" path="res://diccionarios/containersLoot/loot/weapons/kilo-9Loot.tres" id="2_sd7x5"]
+[ext_resource type="Resource" uid="uid://dx24lckuxty26" path="res://diccionarios/containersLoot/loot/weapons/ShotgunLoot.tres" id="3_1ma3q"]
+[ext_resource type="Resource" uid="uid://ddwmiqhg3jobq" path="res://diccionarios/containersLoot/loot/medic/antidoteLoot.tres" id="4_qtwd1"]
+[ext_resource type="Resource" uid="uid://bvn7fnew280bh" path="res://diccionarios/containersLoot/loot/GenericItems/GoldRingLoot.tres" id="5_s0gan"]
+[ext_resource type="Resource" uid="uid://giny2eyppvnf" path="res://diccionarios/containersLoot/loot/GenericItems/FuelLoot.tres" id="6_c48m4"]
+[ext_resource type="Texture2D" uid="uid://cgs3mdgecs2nd" path="res://sprites/containers/Drop.png" id="7_t6vxd"]
+
+[resource]
+script = ExtResource("2_5p5pl")
+ContainerName = "Drop"
+Sprite = ExtResource("7_t6vxd")
+RequiredKeyID = "Tarjet Green"
+LootTable = Array[ExtResource("1_4b07f")]([ExtResource("2_sd7x5"), ExtResource("3_1ma3q"), ExtResource("4_qtwd1"), ExtResource("5_s0gan"), ExtResource("6_c48m4")])
+metadata/_custom_type_script = "uid://ctbms4de8hu8r"

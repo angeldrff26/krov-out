@@ -1,0 +1,336 @@
+[gd_scene format=3 uid="uid://csaxo07pmayug"]
+
+[ext_resource type="Script" uid="uid://ckmbuvkfhy781" path="res://scripts/SelectRol.cs" id="1_2s3fo"]
+[ext_resource type="Shader" uid="uid://ccg3lmycpom7o" path="res://shaders/visualaspect.gdshader" id="1_ysqby"]
+[ext_resource type="FontFile" uid="uid://b4y6fbk0jjj2j" path="res://fonts/m5x7.ttf" id="2_2s3fo"]
+[ext_resource type="Shader" uid="uid://cyx802jku2u0i" path="res://shaders/effectsmbient.gdshader" id="2_xj5c0"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_v5t61"]
+noise_type = 0
+seed = 1
+frequency = 0.004
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_dnx7h"]
+width = 1280
+height = 640
+noise = SubResource("FastNoiseLite_v5t61")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6ng0y"]
+shader = ExtResource("2_xj5c0")
+shader_parameter/noise_texture = SubResource("NoiseTexture2D_dnx7h")
+shader_parameter/toxic_color = Color(0.8295282, 0.91002864, 0.9971927, 1)
+shader_parameter/color_intensity = 0.090000004275
+shader_parameter/noise_intensity = 0.050000002375
+shader_parameter/noise_speed = Vector2(0.04, 0.03)
+shader_parameter/vignette_intensity = 0.650000030875
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v5t61"]
+bg_color = Color(0.38431373, 0, 0, 0.38039216)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dnx7h"]
+bg_color = Color(0.3621447, 2.5238562e-06, 1.5161187e-06, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ng0y"]
+bg_color = Color(1, 1, 1, 0.27450982)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xj5c0"]
+shader = ExtResource("1_ysqby")
+
+[node name="SelectRol" type="Control" unique_id=1502616815]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2s3fo")
+
+[node name="ambientEffect" type="ColorRect" parent="." unique_id=959936969]
+material = SubResource("ShaderMaterial_6ng0y")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Titulo" type="Label" parent="." unique_id=877553989]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.24400002
+anchor_top = 0.141
+anchor_right = 0.767
+anchor_bottom = 0.31100002
+offset_left = -0.32000732
+offset_top = 19.759995
+offset_right = 0.23999023
+offset_bottom = 19.959991
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(1, 0, 0, 0.1764706)
+theme_override_constants/shadow_offset_y = 8
+theme_override_font_sizes/font_size = 38
+text = "¿ C U A L   F U E   T U   P A S A D O
+A N T E S   D E L   A P O C A L I P S I S ?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Atras" type="Button" parent="." unique_id=115550092]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 64.0
+offset_top = 32.0
+offset_right = -1088.0
+offset_bottom = -580.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2s3fo")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_v5t61")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dnx7h")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6ng0y")
+text = "B A C K
+"
+
+[node name="Deportista" type="Button" parent="." unique_id=1585518047]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 480.0
+offset_top = 272.0
+offset_right = -672.0
+offset_bottom = -340.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2s3fo")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_v5t61")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dnx7h")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6ng0y")
+text = "Deportista"
+
+[node name="Label" type="Label" parent="Deportista" unique_id=383629069]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.5
+anchor_right = 1.0
+anchor_bottom = 1.036
+offset_right = -138.0
+offset_bottom = -0.00799942
+theme_override_fonts/font = ExtResource("2_2s3fo")
+text = "speed +10
+sprint +10"
+
+[node name="Policia" type="Button" parent="." unique_id=607380073]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 480.0
+offset_top = 336.0
+offset_right = -672.0
+offset_bottom = -276.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2s3fo")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_v5t61")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dnx7h")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6ng0y")
+text = "Policia"
+
+[node name="Label" type="Label" parent="Policia" unique_id=210530984]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.625
+anchor_bottom = 1.143
+offset_right = 128.0
+offset_bottom = -0.0040016174
+theme_override_fonts/font = ExtResource("2_2s3fo")
+text = "Punteria +0.2%
+Tecnica +0.5%"
+
+[node name="Cazador" type="Button" parent="." unique_id=500588500]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 480.0
+offset_top = 400.0
+offset_right = -672.0
+offset_bottom = -212.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2s3fo")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_v5t61")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dnx7h")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6ng0y")
+text = "Cazador
+"
+
+[node name="Label" type="Label" parent="Cazador" unique_id=579990226]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.56200004
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -0.06399536
+offset_top = 8.0
+offset_right = -132.0
+offset_bottom = 3.0
+theme_override_fonts/font = ExtResource("2_2s3fo")
+text = "Punteria +0.7"
+
+[node name="Medico" type="Button" parent="." unique_id=2046203574]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 672.0
+offset_top = 272.0
+offset_right = -480.0
+offset_bottom = -340.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2s3fo")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_v5t61")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dnx7h")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6ng0y")
+text = "Medico
+"
+
+[node name="Label" type="Label" parent="Medico" unique_id=1610962257]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 2.219
+anchor_bottom = 1.0
+offset_left = 136.0
+offset_top = 8.0
+offset_right = -0.03201294
+offset_bottom = 9.0
+theme_override_fonts/font = ExtResource("2_2s3fo")
+text = "Medicina +1.5% mas efectiva.
+"
+
+[node name="Criminal" type="Button" parent="." unique_id=655788104]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 672.0
+offset_top = 336.0
+offset_right = -480.0
+offset_bottom = -276.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2s3fo")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_v5t61")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dnx7h")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6ng0y")
+text = "Criminal
+
+"
+
+[node name="Label" type="Label" parent="Criminal" unique_id=1144903243]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.789
+anchor_bottom = 1.036
+offset_left = 136.0
+offset_right = 0.0079956055
+offset_bottom = -0.00799942
+theme_override_fonts/font = ExtResource("2_2s3fo")
+text = "Punteria +0.2%
+Prot. Golpes +0.5%"
+
+[node name="Empresario" type="Button" parent="." unique_id=764081836]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 672.0
+offset_top = 400.0
+offset_right = -480.0
+offset_bottom = -212.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_2s3fo")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_v5t61")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dnx7h")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6ng0y")
+text = "Empresario
+"
+
+[node name="Label" type="Label" parent="Empresario" unique_id=1113485784]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.672
+anchor_bottom = 1.143
+offset_left = 136.0
+offset_top = 8.0
+offset_right = -0.01600647
+offset_bottom = -1.0040016
+theme_override_fonts/font = ExtResource("2_2s3fo")
+text = "Regateo +1.25%"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1259113188]
+z_index = -1
+material = SubResource("ShaderMaterial_xj5c0")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+color = Color(0.48169726, 0.6886088, 0.61560136, 1)

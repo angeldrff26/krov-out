@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="AmmoResource" format=3 uid="uid://c246x6i2cobe8"]
+
+[ext_resource type="Script" uid="uid://bwb4t2ixfwre" path="res://diccionarios/items/ammo/AmmoResource.cs" id="1_58be7"]
+[ext_resource type="Texture2D" uid="uid://dg6x53e3upbfv" path="res://sprites/items/ammo/shells.png" id="1_qpypx"]
+
+[resource]
+script = ExtResource("1_58be7")
+Tipo = 2
+ItemName = "Shells"
+ItemID = "SHELLS_AMMO"
+Icon = ExtResource("1_qpypx")
+Value = 35
+StackMax = 1
+metadata/_custom_type_script = "uid://bwb4t2ixfwre"

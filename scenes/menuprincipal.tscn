@@ -1,0 +1,150 @@
+[gd_scene format=3 uid="uid://mtxp60618ho4"]
+
+[ext_resource type="FontFile" uid="uid://b4y6fbk0jjj2j" path="res://fonts/m5x7.ttf" id="1_a2xx0"]
+[ext_resource type="Script" uid="uid://c1pq628bpk630" path="res://scripts/Menuprincipal.cs" id="1_m2urs"]
+[ext_resource type="Shader" uid="uid://ccg3lmycpom7o" path="res://shaders/visualaspect.gdshader" id="2_x4nhi"]
+[ext_resource type="AudioStream" uid="uid://00abyyf66bmd" path="res://sound/Music/Ciguaro.ogg" id="2_xb6ls"]
+[ext_resource type="Shader" uid="uid://cyx802jku2u0i" path="res://shaders/effectsmbient.gdshader" id="4_cosuh"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_cosuh"]
+noise_type = 0
+seed = 1
+frequency = 0.004
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_cosuh"]
+width = 1280
+height = 640
+noise = SubResource("FastNoiseLite_cosuh")
+seamless = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xb6ls"]
+shader = ExtResource("4_cosuh")
+shader_parameter/noise_texture = SubResource("NoiseTexture2D_cosuh")
+shader_parameter/toxic_color = Color(0.8295282, 0.91002864, 0.9971927, 1)
+shader_parameter/color_intensity = 0.090000004275
+shader_parameter/noise_intensity = 0.050000002375
+shader_parameter/noise_speed = Vector2(0.04, 0.03)
+shader_parameter/vignette_intensity = 0.650000030875
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x4nhi"]
+bg_color = Color(0.38431373, 0, 0, 0.38039216)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m2urs"]
+bg_color = Color(0.3621447, 2.5238562e-06, 1.5161187e-06, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cosuh"]
+bg_color = Color(1, 1, 1, 0.27450982)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_m2urs"]
+shader = ExtResource("2_x4nhi")
+
+[node name="MenuPrincipal" type="Control" unique_id=11871618]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_m2urs")
+MusicaDeEsteNivel = ExtResource("2_xb6ls")
+
+[node name="ambientEffect" type="ColorRect" parent="." unique_id=1189580053]
+material = SubResource("ShaderMaterial_xb6ls")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Titulo" type="Label" parent="." unique_id=1876242489]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.316
+anchor_top = 0.19700001
+anchor_right = 0.694
+anchor_bottom = 0.342
+offset_left = 0.44522095
+offset_top = 0.0695343
+offset_right = 0.60736084
+offset_bottom = 0.26956177
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_shadow_color = Color(1, 0, 0, 0.1764706)
+theme_override_constants/shadow_offset_y = 8
+theme_override_font_sizes/font_size = 68
+text = "K R O V    O U T"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Play" type="Button" parent="." unique_id=145002005]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.45000002
+anchor_top = 0.55300003
+anchor_right = 0.55
+anchor_bottom = 0.597
+offset_top = 0.07998657
+offset_bottom = -0.08001709
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a2xx0")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_x4nhi")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_m2urs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cosuh")
+text = "P L A Y"
+
+[node name="Opciones" type="Button" parent="." unique_id=709532661]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.44400004
+anchor_top = 0.652
+anchor_right = 0.55600005
+anchor_bottom = 0.69500005
+offset_left = 7.6799316
+offset_top = -0.27999878
+offset_right = -7.6800537
+offset_bottom = 0.19995117
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.38431373, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_a2xx0")
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_x4nhi")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_m2urs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cosuh")
+text = " O P C I O N E S "
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1615476276]
+z_index = -1
+material = SubResource("ShaderMaterial_m2urs")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+color = Color(0.5738447, 0.6549655, 0.6712227, 1)

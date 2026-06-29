@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cow5fjwapmqqk"]
+
+[ext_resource type="Script" uid="uid://cjydphlk4a2r7" path="res://diccionarios/items/ItemData.cs" id="1_hmqni"]
+[ext_resource type="Texture2D" uid="uid://c5ce8biae5xbi" path="res://sprites/items/genericItems/fuel.png" id="1_ynf18"]
+
+[resource]
+script = ExtResource("1_hmqni")
+ItemName = "Fuel"
+ItemID = "FUEL"
+Icon = ExtResource("1_ynf18")
+Value = 80
+StackMax = 0
+metadata/_custom_type_script = "uid://cjydphlk4a2r7"
